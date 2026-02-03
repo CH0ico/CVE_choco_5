@@ -12,7 +12,7 @@
 
 ## submitter
 
--  Choco094late
+-  
 
 ## Vulnerable File
 
@@ -24,7 +24,7 @@
 
 ## Software Link
 
--https://www.sourcecodester.com/php/14838/simple-responsive-tourism-website-using-php-free-source-code.html
+- https://www.sourcecodester.com/php/14838/simple-responsive-tourism-website-using-php-free-source-code.html
 
 #PROBLEM TYPE
 
@@ -41,6 +41,10 @@ Impact
 firstnameRIPTION
 
 - During the security review of "Simple Responsive Tourism Website", I discovered a critical XSS vulnerability in the "/tourism/classes/Master.php?f=register" file. This vulnerability stems from insufficient user input validation and output encoding of the 'firstname' parameter, allowing attackers to inject malicious script code. Therefore, attackers can execute arbitrary scripts in the victim's browser, steal sensitive information, and perform operations on behalf of the victim. Immediate remedial measures are needed to ensure system security and protect user data.
+
+# Description
+
+- A cross-site scripting (XSS) vulnerability exists in the `register` functionality (`/tourism/classes/Master.php?f=register`) of Simple Responsive Tourism Website version 1.0. The vulnerability is caused by improper neutralization of user input in the `firstname` parameter (and potentially other parameters) during output. The application fails to adequately validate, filter, or encode user-supplied data before reflecting it back in the HTTP response. An unauthenticated remote attacker can exploit this vulnerability by injecting malicious JavaScript payloads into the `firstname` field (or other vulnerable fields). Successful exploitation allows the execution of arbitrary script code within the context of a victim's browser session. This can lead to session hijacking, theft of sensitive information (such as cookies or session tokens), defacement of the website, or redirection to malicious sites. The vulnerability poses a direct threat to user privacy and application security.
 
 ## No login or authorization is required to exploit this vulnerability
 
